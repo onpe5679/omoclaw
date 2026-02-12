@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.tgz
+/tmp/
+.DS_Store
+TASK.md
+TASK-PUBLISH.md
+REFERENCE.md
+RESEARCH.md
